@@ -1,9 +1,13 @@
-# Planungen für 1.0
+# Planungen für 3.0
 
 Dies ist eine unverbindliche Liste von Dingen, die mit dem nächsten Release kommen könnten:
+* Bereitstellung als Microservice für die Unterstützung anderer Programmiersprachen
 * Entsorgung einer Reihe von Klassen, die "deprecated" sind
-* Interne Umstellung der Verwaltung der einzelnen Felder: die interne Hashmap (String -> Feld) wird auf Hashmap (Enum -> Feld) umgestellt werden. Momentan findet hier noch zuviel "Magic" durch die Verwendung eines Strings als Schlüssel statt.
-* Branching-Strategie: http://www.mageblog.de/2012/06/13/erfolgreiches-git-branching-modell/
-* ausführbare Jar-Datei erzeugen
+
+## Was bisher geschah
+
+* Ab Version 2 wird die Branching-Strategie aus http://www.mageblog.de/2012/06/13/erfolgreiches-git-branching-modell/ verfolgt.
+* Ab Version 1.1.0 können die verschiedene Felder nicht nur als Enum, sondern auch über XML definiert werden
+* Ab Version 0.9.3 gibt es eine ausführbare Jar-Datei
 
 <small>Alle Angaben ohne Gewähr</small>
